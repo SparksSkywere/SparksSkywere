@@ -34,6 +34,9 @@ My own repos. Forks are in the next table.
 
 | Tool | What it does |
 | --- | --- |
+| [SkyAI](https://github.com/SparksSkywere/SkyAI) | Native C++20 studio for local AI bots. Offline by default, and it can keep several models loaded at once. |
+| [Skywere File Manager](https://github.com/SparksSkywere/skywere-file-manager) | Privacy policy for the Skywere File Manager Android app. |
+| [S&amp;box Support](https://github.com/SparksSkywere/visualcode-S8box-extension) | VS Code extension for s&amp;box scripts. Edits the .sbproj compiler settings and shows the server and client branches. |
 | [Windows Maintenance](https://github.com/SparksSkywere/WindowsMaintenance) | PowerShell. Runs the cleanup and maintenance jobs. [Page](https://www.skywereindustries.com/software/windowsmaintenance/) |
 | [Classic Launch](https://github.com/SparksSkywere/ClassicLauncher) | Runs programs from DOS, 95, 98, 2000, and XP on Windows 10 and 11. [Page](https://www.skywereindustries.com/software/classiclaunch/) |
 | [Windows Defrag](https://github.com/SparksSkywere/WindowsDefrag) | Cluster map, layout, SSD and NVMe detection, TRIM. [Page](https://www.skywereindustries.com/software/windowsdefrag/) |
@@ -71,9 +74,9 @@ Forks I keep. The first rows are the ones I have changed.
 | [EXE File Analyzer](https://github.com/SparksSkywere/exe-file-analyzer) | [piplarsson/exe-file-analyzer](https://github.com/piplarsson/exe-file-analyzer) | Rebuilt as a GUI. |
 | [Vintage Story Pickup Artist](https://github.com/SparksSkywere/vintagestory-pickupartist) | [mass8326/vintagestory-pickupartist](https://github.com/mass8326/vintagestory-pickupartist) | Fixed the mod for Vintage Story 1.21.5. |
 | [Discord channel merge bot](https://github.com/SparksSkywere/discord-channel-merge-bot) | [Nimiates/discord-channel-merge-bot](https://github.com/Nimiates/discord-channel-merge-bot) | Edits to the bot script and the readme. |
+| [SkyFox](https://github.com/SparksSkywere/skyfox) | [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) | SkyFox branding, built-in ad and tracker blocking, a classic layout, and privacy and memory changes. |
 | [Haven](https://github.com/SparksSkywere/Haven) | [ancsemi/Haven](https://github.com/ancsemi/Haven) | No commits made. |
 | [s&amp;box](https://github.com/SparksSkywere/sbox-public) | [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) | No commits made. |
-| [SkyFox](https://github.com/SparksSkywere/skyfox) | [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) | No commits made. |
 | [ReactOS](https://github.com/SparksSkywere/reactos) | [reactos/reactos](https://github.com/reactos/reactos) | No commits made. |
 | [Stable Diffusion web UI](https://github.com/SparksSkywere/stable-diffusion-webui) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | No commits made. |
 | [VS Code Palpets](https://github.com/SparksSkywere/vscode-palpets) | [tonybaloney/vscode-pets](https://github.com/tonybaloney/vscode-pets) | No commits made. |
@@ -83,6 +86,8 @@ Forks I keep. The first rows are the ones I have changed.
 | [KinectCam v2](https://github.com/SparksSkywere/KinectCamV2) | [DavidObando/KinectCamV2](https://github.com/DavidObando/KinectCamV2) | No commits made. |
 | [Modrinth mod updater](https://github.com/SparksSkywere/feature-fixenv) | [bastrian/modrinth-mod-updater](https://github.com/bastrian/modrinth-mod-updater) | No commits made. |
 | [UE Asset Downloader](https://github.com/SparksSkywere/UEAssetDownloader) | [JMBROGB666/UEAssetDownloader](https://github.com/JMBROGB666/UEAssetDownloader) | No commits made. |
+| [llm.asm](https://github.com/SparksSkywere/llm.asm) | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | No commits made. |
+| [NT5.1](https://github.com/SparksSkywere/NT5.1) | [Javascripter78/NT5.1](https://github.com/Javascripter78/NT5.1) | No commits made. |
 
 ### Hands on
 
