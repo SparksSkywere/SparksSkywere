@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.skywereindustries.com/">
-    <img src="https://www.skywereindustries.com/Assets/Images/Sparks_Rikkor_Render.jpg" alt="Sparks, a mint-green and white Rikkor in goggles and a cream coat, waving on a grassy hill. A small orange character sits on his head." width="860">
+    <img src="https://github.com/SparksSkywere/SparksSkywere/blob/master/Hobbi_Waving.png" alt="Sparks, a mint-green and white Rikkor in goggles and a cream coat, waving infront of clouds." width="860">
   </a>
 </p>
 
