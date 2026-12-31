@@ -34,6 +34,7 @@ My own repos. Forks are in the next table.
 
 | Tool | What it does |
 | --- | --- |
+| [Sparks Tool Suite](https://github.com/SparksSkywere/visualcode-Sparks-Tool-Suite) | Lazy-loaded VS Code editor utilities, with no telemetry. |
 | [SkyAI](https://github.com/SparksSkywere/SkyAI) | Native C++20 studio for local AI bots. Offline by default, and it can keep several models loaded at once. |
 | [Skywere File Manager](https://github.com/SparksSkywere/skywere-file-manager) | Privacy policy for the Skywere File Manager Android app. |
 | [S&amp;box Support](https://github.com/SparksSkywere/visualcode-S8box-extension) | VS Code extension for s&amp;box scripts. Edits the .sbproj compiler settings and shows the server and client branches. |
@@ -74,7 +75,7 @@ Forks I keep. The first rows are the ones I have changed.
 | [EXE File Analyzer](https://github.com/SparksSkywere/exe-file-analyzer) | [piplarsson/exe-file-analyzer](https://github.com/piplarsson/exe-file-analyzer) | Rebuilt as a GUI. |
 | [Vintage Story Pickup Artist](https://github.com/SparksSkywere/vintagestory-pickupartist) | [mass8326/vintagestory-pickupartist](https://github.com/mass8326/vintagestory-pickupartist) | Fixed the mod for Vintage Story 1.21.5. |
 | [Discord channel merge bot](https://github.com/SparksSkywere/discord-channel-merge-bot) | [Nimiates/discord-channel-merge-bot](https://github.com/Nimiates/discord-channel-merge-bot) | Edits to the bot script and the readme. |
-| [SkyFox](https://github.com/SparksSkywere/skyfox) | [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) | SkyFox branding, built-in ad and tracker blocking, a classic layout, and privacy and memory changes. |
+| [SkyFox](https://github.com/SparksSkywere/skyfox) | [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) | SkyFox branding, built-in ad and tracker blocking, a classic layout, privacy and memory changes, and SkyFox 1.2, which remembers volume for each site, can disable WebRTC, sandboxes PDFs, and checks GitHub for updates. |
 | [Haven](https://github.com/SparksSkywere/Haven) | [ancsemi/Haven](https://github.com/ancsemi/Haven) | No commits made. |
 | [s&amp;box](https://github.com/SparksSkywere/sbox-public) | [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) | No commits made. |
 | [ReactOS](https://github.com/SparksSkywere/reactos) | [reactos/reactos](https://github.com/reactos/reactos) | No commits made. |
